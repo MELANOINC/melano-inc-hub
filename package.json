@@ -1,0 +1,12 @@
+{
+  "name": "melano-inc-hub",
+  "version": "1.0.0",
+  "description": "Hub web para Melano Inc - Funnel de ventas automatizadas",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
